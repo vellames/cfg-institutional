@@ -31,7 +31,7 @@ function NormalizedLinkComponent({
   });
 
   return (
-    <Link href={`${baseUrl}?redirectedby=cfg&${queryParams.toString()}`} target="_blank">
+    <Link href={`${baseUrl}?redirectedby=cfg&${queryParams.toString()}`}>
       {children}
     </Link>
   );
