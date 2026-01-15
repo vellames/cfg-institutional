@@ -30,6 +30,7 @@ export default function Signature() {
                 <p className="flex mt-2"><CheckIcon /> <span className="pl-1">Acesso a 25 desafios gratuitos</span></p>
               </div>
               
+
               <div className="h-[460px] flex flex-col p-4 w-[350px] rounded border-[0.05em] border-[#000] bg-[#fff] text-[#000]">
                 <p className="mt-2 mb-4">Plano Anual</p>
                 <H1>R$799<small className="text-[14px] font-normal"> /anual</small></H1>
