@@ -32,7 +32,7 @@ export default function Signature() {
               
               <div className="h-[460px] flex flex-col p-4 w-[350px] rounded border-[0.05em] border-[#000] bg-[#fff] text-[#000]">
                 <p className="mt-2 mb-4">Plano Anual</p>
-                <H1>R$440<small className="text-[14px] font-normal"> /anual</small></H1>
+                <H1>R$799<small className="text-[14px] font-normal"> /anual</small></H1>
                 <p className="mt-2 mb-4 text-[#9902fa]">Desconto de R$88 por ano</p>
                 <p className="mt-2">Escolha a assinatura que melhor se adapta aos seus objetivos de longo prazo</p>
                 <NormalizedLink baseUrl='https://app.codeforgiants.com/br/offers'>
@@ -48,7 +48,7 @@ export default function Signature() {
 
               <div className="h-[400px] p-4 mb-8 md:mb-0 text-[#000] w-[350px] mt-6 rounded md:rounded-r-md border-[0.05em] border-[#000] bg-[#fff]">
                 <p className="mt-2 mb-4">Plano Mensal</p>
-                <H1>R$44<small className="text-[14px] font-normal"> /mensal</small></H1>
+                <H1>R$89<small className="text-[14px] font-normal"> /mensal</small></H1>
                 <p className="mt-2">Escolha a assinatura que melhor se adapta aos seus objetivos de longo prazo</p>
                 <NormalizedLink baseUrl='https://app.codeforgiants.com/br/offers'>
                   <button className="mx-auto mt-2 flex items-center h-[53px] hover:h-[55px] w-[98%] hover:w-full justify-center border-2 border-[#C082FF] border-r-[#7967FF] rounded mt-6 mb-4 p-2">
